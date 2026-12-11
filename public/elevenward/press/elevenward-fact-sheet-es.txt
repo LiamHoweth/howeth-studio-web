@@ -4,29 +4,31 @@ Desarrollo y publicación: Beopity
 Web: https://beopity.com/elevenward/es/
 Contacto de prensa: howethstudio@gmail.com
 
-Género: RPG global de carrera y vida futbolística
-Plataformas: disponible en iPhone y iPad; Android en desarrollo
+Género: juego de carrera futbolística con partidos en 3D en tiempo real y gestión de club
+Plataformas: iPhone y iPad
 App Store: https://apps.apple.com/us/app/elevenward/id6809308325
-Jugadores: Un jugador
-Público: Mayores de 13 años
 Idiomas de lanzamiento: inglés, español, portugués de Brasil y francés
 
-Elevenward acompaña a un futbolista original desde sus inicios hasta la retirada. Cada jornada combina entrenamiento, una decisión futbolística de riesgo y consecuencias transparentes sobre forma, físico, confianza, dinero, relaciones, contratos, traspasos, títulos y legado.
+Elevenward 2.0: partidos en 3D en tiempo real, en horizontal, en iPhone y iPad. Elevenward 2.0 se ha rehecho desde cero. Crea tu futbolista, elige el pase, apunta el disparo y decide los grandes momentos. Después, construye una carrera que termine en el Salón de la Fama.
 
-La carrera normal completa es gratuita y funciona sin conexión y sin cuenta. Las funciones de cuenta opcionales requieren internet. No hay anuncios, suscripciones, cajas de botín, moneda prémium ni límites de energía. Los pases permanentes opcionales añaden mejoras del desarrollo y los ingresos positivos, espacios de carrera y cosméticos. Ventajas de los pases en la versión 1.1: VIP ofrece 1,5× desarrollo semanal e ingresos positivos, cinco espacios y cosméticos prémium. Los pases específicos ofrecen 2× y se combinan con VIP hasta 3×. Acceso Total incluye los tres beneficios. Los precios actuales y Restaurar compras están en la Tienda.
+Contenido de Elevenward 2.0:
+- Partidos en 3D en tiempo real: muévete, regatea, pasa y dispara con controles táctiles pensados para iPhone y iPad
+- Elige quién recibe tu pase y apunta con una mira que muestra tu precisión real; los penaltis y las faltas directas usan el mismo control de dirección, potencia y efecto
+- Juega los 90 minutos, solo los grandes momentos o ve directo al resultado
+- Carrera: elige posición, estilo de juego y aspecto; entrena, consigue mejoras, firma contratos, elige agente, consigue patrocinadores y estudia las ofertas de otros clubes
+- Convocatorias de la selección, premios, vitrina de trofeos, el Camino de carrera y el Salón de la Fama
+- Jefe del club: alineación, formación, mentalidad, fichajes y cesiones, equipación y escudo, cantera y finanzas
+- Partido rápido, ejercicios del Campo de entrenamiento con medallas y un nuevo Momento diario cada día
+- Inicio de sesión opcional con Apple o Google: la tabla del Desafío semanal, amigos con código de invitación, clasificaciones y copia de seguridad en la nube
 
-Próxima versión 1.1 (en preparación para la revisión de Apple; aún no disponible):
-- 520 clubes ficticios en 52 ligas de 48 países, además de 48 selecciones nacionales
-- Ascensos, descensos, copas nacionales y competiciones internacionales
-- Cuatro familias de posiciones y 12 arquetipos
-- Entrenamiento semanal y decisiones seguras, equilibradas o audaces; los partidos son simulados
-- Ambiciones, historias recurrentes del mentor, diarios de partidos y decisiones y archivos del Salón de la Fama
-- Carreras normales completas sin conexión; pases permanentes y funciones de cuenta en línea opcionales
+Todos los modos son gratis. No hay anuncios ni suscripciones. Cuatro compras únicas opcionales añaden mejoras permanentes, y ninguna es necesaria para jugar: Pack Inicial VIP (1,5× desarrollo e ingresos, cinco espacios de carrera en lugar de dos y cosméticos prémium), 2× Desarrollo (duplica el desarrollo de atributos), 2× Dinero (duplica los ingresos positivos, incluidos los pagos de patrocinadores) y Pase Acceso Total (3× desarrollo e ingresos, cinco espacios de carrera y cosméticos prémium). Las mejoras se combinan hasta un máximo de 3×. Los precios actuales y Restaurar compras están en la Tienda.
 
 Lema: El trabajo antes del ruido.
+
+Todos los clubes, jugadores y competiciones de Elevenward son ficticios. El juego no está afiliado a ninguna liga, club ni jugador real.
 
 Sobre Beopity:
 Beopity es un estudio independiente que crea productos digitales reflexivos, respetuosos con la privacidad y juegos originales.
 
 Uso editorial:
-Estos recursos pueden utilizarse para una cobertura editorial fiel de Elevenward. Conserva sus proporciones, colores y espacio libre. No alteres las marcas ni sugieras respaldo. Contacta con Beopity para otros formatos o usos. El material de la próxima actualización puede cambiar antes de su publicación.
+Estos recursos pueden utilizarse para una cobertura editorial fiel de Elevenward. Conserva sus proporciones, colores y espacio libre. No alteres las marcas ni sugieras respaldo. Contacta con Beopity para otros formatos o usos. El material gráfico puede cambiar entre versiones.

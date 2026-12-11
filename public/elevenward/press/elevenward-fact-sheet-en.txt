@@ -4,31 +4,31 @@ Developer and publisher: Beopity
 Website: https://beopity.com/elevenward/
 Press contact: howethstudio@gmail.com
 
-Genre: Global football career and life RPG
-Platforms: Available on iPhone and iPad; Android in development
+Genre: Football career game with real-time 3D matches and club management
+Platforms: iPhone and iPad
 App Store: https://apps.apple.com/us/app/elevenward/id6809308325
-Players: Single-player
-Audience: Ages 13+
 Launch languages: English, Spanish, Brazilian Portuguese, and French
 
-Elevenward follows one original player from prospect to retirement. Each matchweek asks the player to choose a training focus, manage risk in a decisive football moment, and live with transparent consequences across form, fitness, trust, money, relationships, contracts, transfers, trophies, and legacy.
+Elevenward 2.0: real-time 3D matches, played in landscape on iPhone and iPad. Elevenward 2.0 is rebuilt from the ground up. Create your player, thread your passes, aim your shot and decide the big moments. Then build a career that ends in the Hall of Fame.
 
-The complete regular career is free and playable offline without an account. Optional account features require internet. There are no ads, subscriptions, loot boxes, premium currency, or energy timers. Optional permanent passes add development and positive-income boosts, extra career slots, and cosmetics. Version 1.1 pass benefits: VIP gives 1.5× weekly development and positive income, five career slots, and premium cosmetics. The focused development and income passes give 2× and stack with VIP to 3×. All-Access includes all three benefits. Current prices and Restore purchases are available in the Store.
+Elevenward 2.0 scope:
+- Real-time 3D matches: move, dribble, pass and shoot with touch controls made for iPhone and iPad
+- Choose who gets your pass, then aim with a target that shows your real accuracy; penalties and direct free kicks use the same aim, power and curl
+- Play all 90 minutes, just the big moments, or skip to the result
+- Career: pick a position, a play style and your look; train, earn upgrades, sign contracts, choose an agent, land sponsors and weigh offers from other clubs
+- National team call-ups, awards, a trophy shelf, the Career Road and the Hall of Fame
+- Club Boss: lineup, formation, mentality, transfers and loans, kit and crest, youth academy and finances
+- Quick Match, Training Ground drills with medals, and a new Daily Moment every day
+- Optional Sign in with Apple or Google: the Weekly challenge table, friends with invite codes, rankings and cloud backup
 
-Upcoming version 1.1 scope (being prepared for App Review; not yet available):
-- 520 fictional clubs across 52 leagues in 48 countries, plus 48 national teams
-- Promotion and relegation, domestic cups, and international competition
-- Four position families and 12 archetypes
-- Choice-driven weekly training and safe, balanced, or bold spotlight decisions; matches are simulated
-- Career ambitions, recurring mentor stories, match and decision journals, and Hall of Fame archives
-- Complete offline regular careers; optional permanent passes and online account features
+Every mode is free to play. There are no ads and no subscriptions. Four optional one-time purchases add permanent boosts, and none of them is needed to play: VIP Starter Pack (1.5× development and income, five career slots instead of two, and premium cosmetics), 2× Development (doubles attribute development), 2× Money (doubles positive income, including sponsor payouts), and All-Access Pass (3× development and income, five career slots, and premium cosmetics). Boosts combine up to a maximum of 3×. Current prices and Restore purchases are available in the Store.
 
 Brand line: The work before the noise.
 
-All club, competition, player, and brand identities in Elevenward are original fictional creations.
+Every club, player and competition in Elevenward is fictional. The game is not affiliated with any real league, club or player.
 
 About Beopity:
 Beopity is an independent studio creating thoughtful, privacy-conscious digital products and original games.
 
 Editorial usage:
-These assets may be used for accurate editorial coverage of Elevenward. Preserve their proportions, colors, and clear space. Do not alter the marks or imply endorsement. Contact Beopity for another format or use. Upcoming-update artwork may change before release.
+These assets may be used for accurate editorial coverage of Elevenward. Preserve their proportions, colors, and clear space. Do not alter the marks or imply endorsement. Contact Beopity for another format or use. Artwork may change between versions.
